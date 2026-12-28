@@ -146,18 +146,7 @@
       "subido": true
     },
     {
-      "titulo": "Aula sobre as Plantas / Comendo Ovos / Aula de Geografia (Quem Ensina Sabe)",
-      "ano": 1989,
-      "arquivo": "chespirito-fase2-1989-02-aula-sobre-o-meio-ambiente.mp4",
-      "episodio": 6,
-      "sinopse": "O Professor Girafales dá uma aula sobre as plantas. Chaves tenta comer alguns ovos do restaurante de Dona Florinda. Em outro segmento, o professor fala sobre geografia.",
-      "duracao_s": 2238.9,
-      "altura": 360,
-      "temporada": 2,
-      "subido": true
-    },
-    {
-      "titulo": "Os Refrescos do Chaves (A Tenda do Chaves)",
+      "titulo": "A Tenda do Chaves",
       "ano": 1989,
       "arquivo": "chespirito-fase2-1989-03-a-tenda-do-chaves.mp4",
       "episodio": 7,
@@ -165,17 +154,6 @@
       "duracao_s": 2465.5,
       "altura": 360,
       "temporada": 2,
-      "subido": true
-    },
-    {
-      "titulo": "O Exame de Recuperação / O Tiro Saiu pela Culatra / O Bolo que Deu Bolo",
-      "ano": 1990,
-      "arquivo": "chespirito-fase2-1990-01-o-exame-de-recuperacao.mp4",
-      "episodio": 1,
-      "sinopse": "Muitas confusões acontecem no exame da escolinha do Professor Girafales. Jaiminho está plantando mudinhas em vasos. Ao mesmo tempo, Chaves compra uma zarabatana e chumbinhos, e dispara em todo mundo! Dona Florinda manda Chaves comprar o bolo mais saboroso que encontrar, pois ela vai dizer ao professor Girafales que ela mesma preparou.",
-      "duracao_s": 2115.6,
-      "altura": 360,
-      "temporada": 3,
       "subido": true
     },
     {
@@ -867,6 +845,32 @@
       "altura": 360,
       "temporada": 3,
       "subido": true
+    },
+    {
+      "titulo": "Compilação — Aula sobre as Plantas / Comendo Ovos / Quem Ensina Sabe!",
+      "ano": 1989,
+      "arquivo": "chespirito-fase2-1989-02-aula-sobre-o-meio-ambiente.mp4",
+      "episodio": 6,
+      "sinopse": "Compilação de três esquetes dubladas pertencentes a transmissões diferentes: “Uma Viagem Espacial” (#428, 1989), “Comendo Ovos” (#431, 1989) e “Quem Ensina Sabe!” (#442, 1989). Não corresponde a um programa original completo do Chespirito.",
+      "duracao_s": 2238.9,
+      "altura": 360,
+      "temporada": 2,
+      "subido": true,
+      "secao": "extras",
+      "tipo": "compilacao-de-esquetes"
+    },
+    {
+      "titulo": "Compilação — A Prova de Recuperação / O Tiro Saiu pela Culatra / O Bolo que Deu Bolo",
+      "ano": 1990,
+      "arquivo": "chespirito-fase2-1990-01-o-exame-de-recuperacao.mp4",
+      "episodio": 1,
+      "sinopse": "Compilação de esquetes de transmissões distintas: “A Prova de Recuperação” (#469, 1990), “O Bolo que Deu Bolo” (#475, 1990) e “O Tiro Saiu pela Culatra” (#495, 1990). Não corresponde a um programa original completo. “A Prova de Recuperação” e “O Tiro Saiu pela Culatra” já constam nos respectivos programas originais do catálogo.",
+      "duracao_s": 2115.6,
+      "altura": 360,
+      "temporada": 3,
+      "subido": true,
+      "secao": "extras",
+      "tipo": "compilacao-de-esquetes"
     }
   ],
   "chaves": [
