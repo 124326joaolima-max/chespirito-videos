@@ -1,13 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "nome": "Reorganização do Programa Chespirito",
-  "status": "estrutura_de_temporadas",
+  "status": "reorganizacao_editorial_para_integracao",
   "regras": {
-    "temporada_1": "Somente os oito volumes O Melhor do Chespirito, mantidos na ordem dos DVDs.",
-    "temporadas_2_a_9": "Uma temporada por ano: 1988 a 1995.",
-    "criterio": "Considerar somente programas com ao menos material dublado em português. Reunir as esquetes no programa original correspondente, sem publicar esquetes integrantes como episódios separados.",
-    "especiais": "A categoria extras e seus registros permanecem inalterados.",
-    "numeracao": "A numeração final dos episódios deve ser sequencial dentro de cada temporada, após a ordenação pela cronologia original dos programas dublados. Os números antigos do catálogo são preservados apenas como referência e não devem ser exibidos."
+    "temporada_1": "Somente os oito volumes O Melhor do Chespirito, na ordem dos DVDs.",
+    "criterio_streaming": "Organizar como catálogo de streaming: cada episódio representa um programa original completo, com suas esquetes reunidas na ordem correta. Não exibir esquetes componentes como episódios independentes.",
+    "agrupamento_de_anos": "Manter temporadas anuais quando houver volume suficiente. Quando dois anos consecutivos tiverem cerca de cinco programas dublados cada, reuni-los em uma única temporada com aproximadamente dez episódios. Evitar temporadas muito curtas; anos com poucos programas podem ser agrupados com anos vizinhos.",
+    "idioma": "Considerar somente material com dublagem em português. Programas sem qualquer trecho dublado não entram e não consomem numeração.",
+    "programas_parciais": "Manter registros parciais para visualizar a organização provisória, identificando claramente o que falta. Não tratá-los como programas completos.",
+    "programas_montados_errados": "Excluir da organização de temporadas os arquivos montados incorretamente, especialmente quando juntam esquetes de programas originais diferentes ou criam duplicatas. Não corrigir apenas o título para mascarar montagem errada.",
+    "duplicidade": "Antes de manter um registro, comparar título, título alternativo, sinopse e esquetes com os demais registros. Uma esquete repetida como parte de um programa composto não deve virar episódio independente.",
+    "especiais": "Manter a categoria extras e seus registros exatamente como estão; não misturar especiais com a sequência regular.",
+    "numeracao": "Renumerar sequencialmente dentro de cada temporada, respeitando a cronologia original dos programas dublados. IDs e números antigos do catálogo são apenas referências internas."
   },
   "temporadas": [
     {
@@ -457,12 +461,12 @@
     },
     {
       "temporada": 7,
-      "ano": 1993,
-      "episodios": []
-    },
-    {
-      "temporada": 8,
-      "ano": 1994,
+      "titulo": "Chespirito — 1993 a 1995",
+      "anos": [
+        1993,
+        1994,
+        1995
+      ],
       "episodios": [
         {
           "titulo": "A Viúva Alegre, Digo... Muito Alegre",
@@ -472,13 +476,10 @@
           "episodio_original_catalogo": 186,
           "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
         }
-      ]
-    },
-    {
-      "temporada": 9,
-      "ano": 1995,
-      "episodios": []
+      ],
+      "observacao": "Temporada agrupada para evitar três temporadas vazias ou quase vazias. A lista reflete apenas os registros atualmente catalogados; deve ser completada conforme forem identificados outros programas dublados."
     }
   ],
-  "nota": "Arquivo de organização editorial. Não substitui catalogo.json nem altera sozinho o feed do addon. A temporada e a ordem final precisam ser aplicadas no catálogo/worker antes da publicação."
+  "nota": "Arquivo de organização editorial. Não substitui catalogo.json nem altera sozinho o feed do addon. A temporada e a ordem final precisam ser aplicadas no catálogo/worker antes da publicação.",
+  "observacao_geral": "Este arquivo define a organização editorial. A integração ao feed depende de aplicar a estrutura ao catálogo consumido pelo addon. A contagem atual reflete registros existentes, não a totalidade comprovada de programas dublados."
 }
