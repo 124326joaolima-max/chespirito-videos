@@ -1,11 +1,11 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "nome": "Reorganização do Programa Chespirito",
   "status": "aplicada_ao_catalogo",
   "regras": {
     "temporada_1": "Somente os oito volumes O Melhor do Chespirito, na ordem dos DVDs.",
     "criterio_streaming": "Organizar como catálogo de streaming: cada episódio representa um programa original completo, com suas esquetes reunidas na ordem correta. Não exibir esquetes componentes como episódios independentes.",
-    "agrupamento_de_anos": "Temporadas curtas de anos consecutivos são agrupadas para formar blocos de streaming mais consistentes: 1987–1989; 1993–1995.",
+    "agrupamento_de_anos": "Temporadas curtas de anos consecutivos foram agrupadas: 1987–1989 e 1992–1995. Não há temporada isolada com apenas um episódio.",
     "idioma": "Considerar somente material com dublagem em português. Programas sem qualquer trecho dublado não entram e não consomem numeração.",
     "programas_parciais": "Registros parciais permanecem visíveis como episódios provisórios; não são removidos só por estarem incompletos.",
     "programas_montados_errados": "Registros que duplicavam esquetes já reunidas em programas compostos ou que apresentavam uma esquete isolada como episódio foram removidos da lista regular.",
@@ -430,9 +430,12 @@
     },
     {
       "temporada": 5,
-      "titulo": "Chespirito — 1992",
+      "titulo": "Chespirito — 1992 a 1995",
       "anos": [
-        1992
+        1992,
+        1993,
+        1994,
+        1995
       ],
       "episodios": [
         {
@@ -504,18 +507,9 @@
           "subido": true,
           "tipo": "programa parcial ou composto",
           "episodio_original_catalogo": 135
-        }
-      ]
-    },
-    {
-      "temporada": 6,
-      "titulo": "Chespirito — 1993 a 1995",
-      "anos": [
-        1994
-      ],
-      "episodios": [
+        },
         {
-          "episodio": 1,
+          "episodio": 8,
           "titulo": "A Viúva Alegre, Digo... Muito Alegre",
           "arquivo": "chespirito-lista-ch-630-incompleto.mp4",
           "ano": 1994,
@@ -528,7 +522,7 @@
     }
   ],
   "nota": "Arquivo de organização editorial. Não substitui catalogo.json nem altera sozinho o feed do addon. A temporada e a ordem final precisam ser aplicadas no catálogo/worker antes da publicação.",
-  "observacao_geral": "Este arquivo espelha a organização aplicada em dados/catalogo.json. Os registros parciais foram mantidos. Especiais fora dos oito DVDs permanecem na fase1, sem numeração de temporada, e a categoria extras não foi alterada.",
+  "observacao_geral": "Este arquivo espelha a organização aplicada em dados/catalogo.json. Temporada 1 contém somente os oito DVDs. Temporada 2 reúne 1987–1989; temporada 3, 1990; temporada 4, 1991; temporada 5, 1992–1995. Registros parciais permanecem. Especiais fora dos DVDs continuam na fase1, sem numeração de temporada; extras não foram alterados.",
   "exclusoes_de_montagem": [
     {
       "arquivo": "chespirito-fase2-1987-01-os-ioios-e-o-relogio.mp4",
