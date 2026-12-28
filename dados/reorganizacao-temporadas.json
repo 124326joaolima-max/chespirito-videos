@@ -1,23 +1,23 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "nome": "Reorganização do Programa Chespirito",
-  "status": "reorganizacao_editorial_para_integracao",
+  "status": "aplicada_ao_catalogo",
   "regras": {
     "temporada_1": "Somente os oito volumes O Melhor do Chespirito, na ordem dos DVDs.",
     "criterio_streaming": "Organizar como catálogo de streaming: cada episódio representa um programa original completo, com suas esquetes reunidas na ordem correta. Não exibir esquetes componentes como episódios independentes.",
-    "agrupamento_de_anos": "Manter temporadas anuais quando houver volume suficiente. Quando dois anos consecutivos tiverem cerca de cinco programas dublados cada, reuni-los em uma única temporada com aproximadamente dez episódios. Evitar temporadas muito curtas; anos com poucos programas podem ser agrupados com anos vizinhos.",
+    "agrupamento_de_anos": "Temporadas curtas de anos consecutivos são agrupadas para formar blocos de streaming mais consistentes: 1987–1989; 1993–1995.",
     "idioma": "Considerar somente material com dublagem em português. Programas sem qualquer trecho dublado não entram e não consomem numeração.",
-    "programas_parciais": "Manter registros parciais para visualizar a organização provisória, identificando claramente o que falta. Não tratá-los como programas completos.",
-    "programas_montados_errados": "Excluir da organização de temporadas os arquivos montados incorretamente, especialmente quando juntam esquetes de programas originais diferentes ou criam duplicatas. Não corrigir apenas o título para mascarar montagem errada.",
+    "programas_parciais": "Registros parciais permanecem visíveis como episódios provisórios; não são removidos só por estarem incompletos.",
+    "programas_montados_errados": "Registros que duplicavam esquetes já reunidas em programas compostos ou que apresentavam uma esquete isolada como episódio foram removidos da lista regular.",
     "duplicidade": "Antes de manter um registro, comparar título, título alternativo, sinopse e esquetes com os demais registros. Uma esquete repetida como parte de um programa composto não deve virar episódio independente.",
     "especiais": "Manter a categoria extras e seus registros exatamente como estão; não misturar especiais com a sequência regular.",
-    "numeracao": "Renumerar sequencialmente dentro de cada temporada, respeitando a cronologia original dos programas dublados. IDs e números antigos do catálogo são apenas referências internas."
+    "numeracao": "Campo episodio foi atualizado no catálogo para numeração sequencial por temporada."
   },
   "temporadas": [
     {
       "temporada": 1,
       "titulo": "O Melhor do Chespirito",
-      "ano": null,
+      "anos": [],
       "episodios": [
         {
           "episodio": 1,
@@ -71,397 +71,492 @@
     },
     {
       "temporada": 2,
-      "ano": 1988,
+      "titulo": "Chespirito — 1987 a 1989",
+      "anos": [
+        1987,
+        1988,
+        1989
+      ],
       "episodios": [
         {
+          "episodio": 1,
+          "titulo": "Os Ioiôs e o Relógio / Os Lunáticos Invadem a Terra",
+          "arquivo": "chespirito-lista-ch-350-incompleto.mp4",
+          "ano": 1987,
+          "estreia": "1987-04-27",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": null
+        },
+        {
+          "episodio": 2,
           "titulo": "Ciências Naturais / Confusão de Cartas / O Calo",
           "arquivo": "chespirito-fase2-1988-01-ciencias-naturais.mp4",
+          "ano": 1988,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 111,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 111
         },
         {
-          "titulo": "Chaves e o Chapolin",
-          "arquivo": "chespirito-lista-ch-423-chaves-e-o-chapolin.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 113,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
+          "episodio": 3,
           "titulo": "Porca Solta Ataca Novamente / O Picadinho da Dona Clotilde",
           "arquivo": "chespirito-lista-ch-413-incompleto.mp4",
+          "ano": 1988,
+          "estreia": "1988-09-05",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 169,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 169
         },
         {
+          "episodio": 4,
           "titulo": "Livro de Animais",
           "arquivo": "chespirito-lista-ch-415-incompleto.mp4",
+          "ano": 1988,
+          "estreia": "1988-10-03",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 170,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 170
+        },
+        {
+          "episodio": 5,
+          "titulo": "Chaves e o Chapolin",
+          "arquivo": "chespirito-lista-ch-423-chaves-e-o-chapolin.mp4",
+          "ano": 1988,
+          "estreia": "1988-12-05",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 113
+        },
+        {
+          "episodio": 6,
+          "titulo": "Aula sobre o Meio Ambiente / Comendo Ovos / Quem Ensina Sabe",
+          "arquivo": "chespirito-fase2-1989-02-aula-sobre-o-meio-ambiente.mp4",
+          "ano": 1989,
+          "estreia": null,
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 122
+        },
+        {
+          "episodio": 7,
+          "titulo": "A Tenda do Chaves",
+          "arquivo": "chespirito-fase2-1989-03-a-tenda-do-chaves.mp4",
+          "ano": 1989,
+          "estreia": null,
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 123
+        },
+        {
+          "episodio": 8,
+          "titulo": "Uma Viagem Espacial",
+          "arquivo": "chespirito-lista-ch-428-incompleto.mp4",
+          "ano": 1989,
+          "estreia": "1989-01-16",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 173
+        },
+        {
+          "episodio": 9,
+          "titulo": "Os Atropelados",
+          "arquivo": "chespirito-lista-ch-432-incompleto.mp4",
+          "ano": 1989,
+          "estreia": "1989-02-13",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 175
+        },
+        {
+          "episodio": 10,
+          "titulo": "A Nave Espacial",
+          "arquivo": "chespirito-lista-ch-444-incompleto.mp4",
+          "ano": 1989,
+          "estreia": "1989-06-05",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 177
         }
       ]
     },
     {
       "temporada": 3,
-      "ano": 1989,
+      "titulo": "Chespirito — 1990",
+      "anos": [
+        1990
+      ],
       "episodios": [
         {
-          "titulo": "Aula sobre o Meio Ambiente / Comendo Ovos / Quem Ensina Sabe",
-          "arquivo": "chespirito-fase2-1989-02-aula-sobre-o-meio-ambiente.mp4",
+          "episodio": 1,
+          "titulo": "O Exame de Recuperação / O Tiro Saiu pela Culatra / O Bolo que Deu Bolo",
+          "arquivo": "chespirito-fase2-1990-01-o-exame-de-recuperacao.mp4",
+          "ano": 1990,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 122,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 131
         },
         {
-          "titulo": "A Tenda do Chaves",
-          "arquivo": "chespirito-fase2-1989-03-a-tenda-do-chaves.mp4",
+          "episodio": 2,
+          "titulo": "Oras Bolas, Chimoltrufia",
+          "arquivo": "chespirito-fase2-1990-03-bks-oras-bolas-chimoltrufia.mp4",
+          "ano": 1990,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 123,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 133
         },
         {
-          "titulo": "Uma Viagem Espacial",
-          "arquivo": "chespirito-lista-ch-428-incompleto.mp4",
+          "episodio": 3,
+          "titulo": "Romeu e Julieta... um Romance de Dar Pena! / O Juiz de Paz... e Cheio de Amor pra Dar! / Uma Mulher Fatal / A Prova de Recuperação",
+          "arquivo": "chespirito-lista-ch-469-1990-ep03.mp4",
+          "ano": 1990,
+          "estreia": "1990-01-15",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 173,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 155
         },
         {
-          "titulo": "Os Atropelados",
-          "arquivo": "chespirito-lista-ch-432-incompleto.mp4",
+          "episodio": 4,
+          "titulo": "Os Mais Lindos Crimes de Fadas... Contos de Fraudes / O Mistério da Velha Mina Abandonada / Tá Pensando que É o Telefone da Sogra? / Uma Aula sobre Dom Quixote de la Mancha",
+          "arquivo": "chespirito-lista-ch-471-1990-ep05.mp4",
+          "ano": 1990,
+          "estreia": "1990-02-05",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 175,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 156
         },
         {
-          "titulo": "A Nave Espacial",
-          "arquivo": "chespirito-lista-ch-444-incompleto.mp4",
+          "episodio": 5,
+          "titulo": "O Pequeno Grande Artista / Devo, Não Nego, Pago quando Puder! / Cirurgiões ou Trapalhões? / Aula de História",
+          "arquivo": "chespirito-lista-ch-473-1990-ep07.mp4",
+          "ano": 1990,
+          "estreia": "1990-02-19",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 177,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 157
+        },
+        {
+          "episodio": 6,
+          "titulo": "Televisão de Segunda Mão / Os Lunáticos Invadem a Terra / Quem Lê Sabe Mais",
+          "arquivo": "chespirito-lista-ch-479-1990-ep13.mp4",
+          "ano": 1990,
+          "estreia": "1990-05-07",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 158
+        },
+        {
+          "episodio": 7,
+          "titulo": "Acudam o Toureiro! / Encomenda Especial / Ajudando a Cruz Vermelha",
+          "arquivo": "chespirito-lista-ch-482-incompleto.mp4",
+          "ano": 1990,
+          "estreia": "1990-06-25",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 179
+        },
+        {
+          "episodio": 8,
+          "titulo": "Essa Dupla Não É Sopa! / O Tiro Saiu pela Culatra / Quem Não For ao Baile, Dança! / Que Cachorrada, Cunhado!",
+          "arquivo": "chespirito-lista-ch-495-1990-ep29-corrigido.mp4",
+          "ano": 1990,
+          "estreia": "1990-12-31",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 159
         }
       ]
     },
     {
       "temporada": 4,
-      "ano": 1990,
+      "titulo": "Chespirito — 1991",
+      "anos": [
+        1991
+      ],
       "episodios": [
         {
-          "titulo": "O Exame de Recuperação / O Tiro Saiu pela Culatra / O Bolo que Deu Bolo",
-          "arquivo": "chespirito-fase2-1990-01-o-exame-de-recuperacao.mp4",
+          "episodio": 1,
+          "titulo": "As Crianças Faltam à Escola / Jaiminho Desafia Seu Barriga / Sujou, Criançada!",
+          "arquivo": "chespirito-fase2-1991-02-as-criancas-faltam-a-escola.mp4",
+          "ano": 1991,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 131,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 142
         },
         {
-          "titulo": "Oras Bolas, Chimoltrufia",
-          "arquivo": "chespirito-fase2-1990-03-bks-oras-bolas-chimoltrufia.mp4",
+          "episodio": 2,
+          "titulo": "Tirando a Sorte Grande / Enfermeiros Trapalhões / Aula de Desenho",
+          "arquivo": "chespirito-fase2-1991-03-tirando-a-sorte-grande.mp4",
+          "ano": 1991,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 133,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 143
         },
         {
-          "titulo": "Romeu e Julieta... um Romance de Dar Pena! / O Juiz de Paz... e Cheio de Amor pra Dar! / Uma Mulher Fatal / A Prova de Recuperação",
-          "arquivo": "chespirito-lista-ch-469-1990-ep03.mp4",
+          "episodio": 3,
+          "titulo": "Satanás Invade a Vila",
+          "arquivo": "chespirito-fase2-1991-05-satanas-invade-a-vila.mp4",
+          "ano": 1991,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 155,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 145
         },
         {
-          "titulo": "Os Mais Lindos Crimes de Fadas... Contos de Fraudes / O Mistério da Velha Mina Abandonada / Tá Pensando que É o Telefone da Sogra? / Uma Aula sobre Dom Quixote de la Mancha",
-          "arquivo": "chespirito-lista-ch-471-1990-ep05.mp4",
+          "episodio": 4,
+          "titulo": "O Jornal e o Poste / O Cozinheiro / O Palhaço / Dr. Chapatin: Luz, Câmera e Confusão",
+          "arquivo": "chespirito-fase2-1991-06-o-jornal-e-o-poste.mp4",
+          "ano": 1991,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 156,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 146
         },
         {
-          "titulo": "O Pequeno Grande Artista / Devo, Não Nego, Pago quando Puder! / Cirurgiões ou Trapalhões? / Aula de História",
-          "arquivo": "chespirito-lista-ch-473-1990-ep07.mp4",
+          "episodio": 5,
+          "titulo": "O Amigo Invisível / As Memórias de Xarope Holmes / Atirei o Pau no Gato / O Desafio de Guilherme Tell",
+          "arquivo": "chespirito-lista-ch-496-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-01-07",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 157,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 160
         },
         {
-          "titulo": "Televisão de Segunda Mão / Os Lunáticos Invadem a Terra / Quem Lê Sabe Mais",
-          "arquivo": "chespirito-lista-ch-479-1990-ep13.mp4",
+          "episodio": 6,
+          "titulo": "Sujou, Criançada! / Pânico no Elevador / O Gato e o Buldogue / Salvem o Meu Bebê!",
+          "arquivo": "chespirito-lista-ch-499-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-02-11",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 158,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 161
         },
         {
-          "titulo": "Essa Dupla Não É Sopa! / O Tiro Saiu pela Culatra / Quem Não For ao Baile, Dança! / Que Cachorrada, Cunhado!",
-          "arquivo": "chespirito-lista-ch-495-1990-ep29-corrigido.mp4",
+          "episodio": 7,
+          "titulo": "O Marinheiro Enjoado / Consultas, Consultas, Negócios à Parte / Tirando a Sorte Grande",
+          "arquivo": "chespirito-lista-ch-503-incompleto.mp4",
+          "ano": 1991,
+          "estreia": "1991-04-08",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 159,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 180
         },
         {
-          "titulo": "Acudam o Toureiro! / Encomenda Especial / Ajudando a Cruz Vermelha",
-          "arquivo": "chespirito-lista-ch-482-incompleto.mp4",
+          "episodio": 8,
+          "titulo": "Me Dê uma Luz! / A Loja de Encrencas / Luz, Câmera e Confusão! / Balas, pra que Te Quero?",
+          "arquivo": "chespirito-lista-ch-507-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-05-27",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 179,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 162
+        },
+        {
+          "episodio": 9,
+          "titulo": "Que Leite Esquisito",
+          "arquivo": "chespirito-lista-ch-509-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-06-24",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 144
+        },
+        {
+          "episodio": 10,
+          "titulo": "O Caso do Bilhete Premiado / Enfermeiros Trapalhões",
+          "arquivo": "chespirito-lista-ch-510-incompleto-corrigido.mp4",
+          "ano": 1991,
+          "estreia": "1991-07-01",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 181
+        },
+        {
+          "episodio": 11,
+          "titulo": "Entre Coices e Pancadas / Temperos Indigestos / O Plasma Vital Corre Perigo",
+          "arquivo": "chespirito-lista-ch-511-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-07-08",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 165
+        },
+        {
+          "episodio": 12,
+          "titulo": "O Mistério da Autópsia / O Amigo Invisível / A Invasão dos Duendes / A Grande Viagem de Colombo",
+          "arquivo": "chespirito-lista-ch-512-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-07-15",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 166
+        },
+        {
+          "episodio": 13,
+          "titulo": "O Jornal e o Poste / Jaiminho Desafia Seu Barriga / Os Maluquinhos Vendem Flores / A Enrascada do Ventríloquo",
+          "arquivo": "chespirito-lista-ch-514-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-07-29",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 163
+        },
+        {
+          "episodio": 14,
+          "titulo": "Pegando um Cineminha / O Sanduíche da Paz",
+          "arquivo": "chespirito-lista-ch-532-incompleto.mp4",
+          "ano": 1991,
+          "estreia": "1991-12-23",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 183
+        },
+        {
+          "episodio": 15,
+          "titulo": "Assinatura Premiada / Espelho, Espelho Meu! / Tentativa de Homicídio / Um Mundo sem Fronteiras",
+          "arquivo": "chespirito-lista-ch-533-1991.mp4",
+          "ano": 1991,
+          "estreia": "1991-12-30",
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 167
         }
       ]
     },
     {
       "temporada": 5,
-      "ano": 1991,
+      "titulo": "Chespirito — 1992",
+      "anos": [
+        1992
+      ],
       "episodios": [
         {
-          "titulo": "As Crianças Faltam à Escola / Jaiminho Desafia Seu Barriga / Sujou, Criançada!",
-          "arquivo": "chespirito-fase2-1991-02-as-criancas-faltam-a-escola.mp4",
+          "episodio": 1,
+          "titulo": "Aula de Linguagem: Inglês / Aula de Música / Escolinha do Professor Girafales: A Comunicação",
+          "arquivo": "chespirito-fase2-1992-01-aula-de-linguagem-ingles.mp4",
+          "ano": 1992,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 142,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 151
         },
         {
-          "titulo": "Tirando a Sorte Grande / Enfermeiros Trapalhões / Aula de Desenho",
-          "arquivo": "chespirito-fase2-1991-03-tirando-a-sorte-grande.mp4",
+          "episodio": 2,
+          "titulo": "Chaveco: O Direito de Não Nascer",
+          "arquivo": "chespirito-fase2-1992-03-chaveco-o-direito-de-nao-nascer.mp4",
+          "ano": 1992,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 143,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 153
         },
         {
-          "titulo": "Que Leite Esquisito",
-          "arquivo": "chespirito-lista-ch-509-1991.mp4",
+          "episodio": 3,
+          "titulo": "Marido Banana, Esposa Tirana",
+          "arquivo": "chespirito-fase2-1992-04-chapolin-ultimo-episodio.mp4",
+          "ano": 1992,
+          "estreia": null,
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 144,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 154
         },
         {
-          "titulo": "Satanás Invade a Vila",
-          "arquivo": "chespirito-fase2-1991-05-satanas-invade-a-vila.mp4",
+          "episodio": 4,
+          "titulo": "O Acusado / Prevenindo Acidentes — Parte 1 / O Elixir Milagroso / Uma Queixa sem Pé nem Cabeça, Digo... sem Palmilha",
+          "arquivo": "chespirito-lista-ch-535-o-acusado.mp4",
+          "ano": 1992,
+          "estreia": "1992-01-20",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 145,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 152
         },
         {
-          "titulo": "O Jornal e o Poste / O Cozinheiro / O Palhaço / Dr. Chapatin: Luz, Câmera e Confusão",
-          "arquivo": "chespirito-fase2-1991-06-o-jornal-e-o-poste.mp4",
+          "episodio": 5,
+          "titulo": "O Boxeador / Aula de Música",
+          "arquivo": "chespirito-lista-ch-550-incompleto.mp4",
+          "ano": 1992,
+          "estreia": "1992-06-08",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 146,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 184
         },
         {
-          "titulo": "O Amigo Invisível / As Memórias de Xarope Holmes / Atirei o Pau no Gato / O Desafio de Guilherme Tell",
-          "arquivo": "chespirito-lista-ch-496-1991.mp4",
+          "episodio": 6,
+          "titulo": "Aula de Inglês",
+          "arquivo": "chespirito-lista-ch-555-incompleto.mp4",
+          "ano": 1992,
+          "estreia": "1992-07-20",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 160,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 185
         },
         {
-          "titulo": "Sujou, Criançada! / Pânico no Elevador / O Gato e o Buldogue / Salvem o Meu Bebê!",
-          "arquivo": "chespirito-lista-ch-499-1991.mp4",
+          "episodio": 7,
+          "titulo": "Problemas do Coração e Muita Confusão",
+          "arquivo": "chespirito-lista-ch-569-problemas-do-coracao.mp4",
+          "ano": 1992,
+          "estreia": "1992-11-23",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 161,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Me Dê uma Luz! / A Loja de Encrencas / Luz, Câmera e Confusão! / Balas, pra que Te Quero?",
-          "arquivo": "chespirito-lista-ch-507-1991.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 162,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Jornal e o Poste / Jaiminho Desafia Seu Barriga / Os Maluquinhos Vendem Flores / A Enrascada do Ventríloquo",
-          "arquivo": "chespirito-lista-ch-514-1991.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 163,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Entre Coices e Pancadas / Temperos Indigestos / O Plasma Vital Corre Perigo",
-          "arquivo": "chespirito-lista-ch-511-1991.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 165,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Mistério da Autópsia / O Amigo Invisível / A Invasão dos Duendes / A Grande Viagem de Colombo",
-          "arquivo": "chespirito-lista-ch-512-1991.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 166,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Assinatura Premiada / Espelho, Espelho Meu! / Tentativa de Homicídio / Um Mundo sem Fronteiras",
-          "arquivo": "chespirito-lista-ch-533-1991.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 167,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Marinheiro Enjoado / Consultas, Consultas, Negócios à Parte / Tirando a Sorte Grande",
-          "arquivo": "chespirito-lista-ch-503-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 180,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Caso do Bilhete Premiado / Enfermeiros Trapalhões",
-          "arquivo": "chespirito-lista-ch-510-incompleto-corrigido.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 181,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Pegando um Cineminha / O Sanduíche da Paz",
-          "arquivo": "chespirito-lista-ch-532-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 183,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 135
         }
       ]
     },
     {
       "temporada": 6,
-      "ano": 1992,
-      "episodios": [
-        {
-          "titulo": "Problemas do Coração e Muita Confusão",
-          "arquivo": "chespirito-lista-ch-569-problemas-do-coracao.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 135,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Aula de Linguagem: Inglês / Aula de Música / Escolinha do Professor Girafales: A Comunicação",
-          "arquivo": "chespirito-fase2-1992-01-aula-de-linguagem-ingles.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 151,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Acusado / Prevenindo Acidentes — Parte 1 / O Elixir Milagroso / Uma Queixa sem Pé nem Cabeça, Digo... sem Palmilha",
-          "arquivo": "chespirito-lista-ch-535-o-acusado.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 152,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Chaveco: O Direito de Não Nascer",
-          "arquivo": "chespirito-fase2-1992-03-chaveco-o-direito-de-nao-nascer.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 153,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Marido Banana, Esposa Tirana",
-          "arquivo": "chespirito-fase2-1992-04-chapolin-ultimo-episodio.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 154,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Prevenindo Acidentes — Parte 2",
-          "arquivo": "chespirito-fase2-1992-02-prevenindo-acidentes-parte-2.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 164,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Boxeador / Aula de Música",
-          "arquivo": "chespirito-lista-ch-550-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 184,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Aula de Inglês",
-          "arquivo": "chespirito-lista-ch-555-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 185,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        }
-      ]
-    },
-    {
-      "temporada": 7,
       "titulo": "Chespirito — 1993 a 1995",
       "anos": [
-        1993,
-        1994,
-        1995
+        1994
       ],
       "episodios": [
         {
+          "episodio": 1,
           "titulo": "A Viúva Alegre, Digo... Muito Alegre",
           "arquivo": "chespirito-lista-ch-630-incompleto.mp4",
+          "ano": 1994,
+          "estreia": "1994-04-04",
           "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 186,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": 186
         }
-      ],
-      "observacao": "Temporada agrupada para evitar três temporadas vazias ou quase vazias. A lista reflete apenas os registros atualmente catalogados; deve ser completada conforme forem identificados outros programas dublados."
+      ]
     }
   ],
   "nota": "Arquivo de organização editorial. Não substitui catalogo.json nem altera sozinho o feed do addon. A temporada e a ordem final precisam ser aplicadas no catálogo/worker antes da publicação.",
-  "observacao_geral": "Este arquivo define a organização editorial. A integração ao feed depende de aplicar a estrutura ao catálogo consumido pelo addon. A contagem atual reflete registros existentes, não a totalidade comprovada de programas dublados.",
+  "observacao_geral": "Este arquivo espelha a organização aplicada em dados/catalogo.json. Os registros parciais foram mantidos. Especiais fora dos oito DVDs permanecem na fase1, sem numeração de temporada, e a categoria extras não foi alterada.",
   "exclusoes_de_montagem": [
     {
+      "arquivo": "chespirito-fase2-1987-01-os-ioios-e-o-relogio.mp4",
+      "motivo": "Sobreposição do quadro Os Ioiôs e o Relógio com o registro composto de 1987."
+    },
+    {
       "arquivo": "chespirito-lista-ch-422-incompleto.mp4",
-      "motivo": "Esquete Confusão de Cartas já está incluída no programa composto de 1988."
+      "motivo": "Confusão de Cartas já está no programa composto Ciências Naturais / Confusão de Cartas / O Calo."
     },
     {
       "arquivo": "chespirito-lista-ch-424-incompleto.mp4",
-      "motivo": "Esquete O Calo já está incluída no programa composto de 1988."
+      "motivo": "O Calo já está no programa composto Ciências Naturais / Confusão de Cartas / O Calo."
     },
     {
       "arquivo": "chespirito-lista-ch-431-incompleto.mp4",
-      "motivo": "Esquete Comendo Ovos já está incluída no programa composto de 1989."
+      "motivo": "Comendo Ovos já está no programa composto de 1989."
     },
     {
       "arquivo": "chespirito-lista-ch-442-incompleto.mp4",
-      "motivo": "Esquete Quem Ensina Sabe já está incluída no programa composto de 1989."
+      "motivo": "Quem Ensina Sabe já está no programa composto de 1989."
     },
     {
       "arquivo": "chespirito-lista-ch-475-incompleto-corrigido.mp4",
-      "motivo": "A montagem repete O Bolo que Deu Bolo, já incluído em outro programa de 1990."
+      "motivo": "Montagem repete O Bolo que Deu Bolo, já incluído no programa composto de 1990."
+    },
+    {
+      "arquivo": "chespirito-fase2-1992-02-prevenindo-acidentes-parte-2.mp4",
+      "motivo": "Parte isolada de um programa; não deve aparecer como episódio independente."
     }
   ]
 }
