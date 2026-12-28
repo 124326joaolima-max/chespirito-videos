@@ -97,23 +97,24 @@
       "altura": 480
     },
     {
-      "titulo": "Chapolin: Aventuras em Marte (telefilme)",
+      "titulo": "Aventuras em Marte",
       "ano": 1981,
       "volume": null,
       "arquivo": "chespirito-telefilme-chapolin-aventuras-em-marte-1981.mp4",
       "sinopse": "Um cientista quer lançar um foguete a Marte por uma rota diferente da habitual; sem aprovação do chefe, chama Chapolin para ajudá-lo a convencer os responsáveis. Chapolin e os astronautas chegam a Marte e ficam presos no planeta, entre marcianas e confusões, sem como voltar à Terra.",
-      "temporada": null,
-      "episodio": null,
+      "temporada": 1,
+      "episodio": 9,
       "duracao_s": 4881.6,
       "altura": 360,
-      "subido": true
+      "subido": true,
+      "tipo": "telefilme"
     },
     {
-      "titulo": "Chapolin: A Nova Lenda do Riacho Molhado",
+      "titulo": "A Nova Lenda do Riacho Molhado",
       "ano": 1985,
       "arquivo": "melhor-chespirito-chapolin-a-lenda-do-riacho-molhado-1985.mp4",
-      "temporada": null,
-      "episodio": null,
+      "temporada": 1,
+      "episodio": 10,
       "tipo": "esquete",
       "duracao_s": 937.3,
       "altura": 360,
