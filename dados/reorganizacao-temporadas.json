@@ -104,22 +104,6 @@
           "tipo": "programa",
           "episodio_original_catalogo": 170,
           "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Confusão de Cartas",
-          "arquivo": "chespirito-lista-ch-422-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 171,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "O Calo",
-          "arquivo": "chespirito-lista-ch-424-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 172,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
         }
       ]
     },
@@ -152,27 +136,11 @@
           "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
         },
         {
-          "titulo": "Comendo Ovos",
-          "arquivo": "chespirito-lista-ch-431-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 174,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
           "titulo": "Os Atropelados",
           "arquivo": "chespirito-lista-ch-432-incompleto.mp4",
           "subido": true,
           "tipo": "programa",
           "episodio_original_catalogo": 175,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Quem Ensina Sabe!",
-          "arquivo": "chespirito-lista-ch-442-incompleto.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 176,
           "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
         },
         {
@@ -243,14 +211,6 @@
           "subido": true,
           "tipo": "programa",
           "episodio_original_catalogo": 159,
-          "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
-        },
-        {
-          "titulo": "Confuso Amor / O Bolo que Deu Bolo",
-          "arquivo": "chespirito-lista-ch-475-incompleto-corrigido.mp4",
-          "subido": true,
-          "tipo": "programa",
-          "episodio_original_catalogo": 178,
           "observacao": "A posição sequencial da temporada deve ser definida pela ordem original dos programas dublados; o número antigo do catálogo não é a numeração do streaming."
         },
         {
@@ -481,5 +441,27 @@
     }
   ],
   "nota": "Arquivo de organização editorial. Não substitui catalogo.json nem altera sozinho o feed do addon. A temporada e a ordem final precisam ser aplicadas no catálogo/worker antes da publicação.",
-  "observacao_geral": "Este arquivo define a organização editorial. A integração ao feed depende de aplicar a estrutura ao catálogo consumido pelo addon. A contagem atual reflete registros existentes, não a totalidade comprovada de programas dublados."
+  "observacao_geral": "Este arquivo define a organização editorial. A integração ao feed depende de aplicar a estrutura ao catálogo consumido pelo addon. A contagem atual reflete registros existentes, não a totalidade comprovada de programas dublados.",
+  "exclusoes_de_montagem": [
+    {
+      "arquivo": "chespirito-lista-ch-422-incompleto.mp4",
+      "motivo": "Esquete Confusão de Cartas já está incluída no programa composto de 1988."
+    },
+    {
+      "arquivo": "chespirito-lista-ch-424-incompleto.mp4",
+      "motivo": "Esquete O Calo já está incluída no programa composto de 1988."
+    },
+    {
+      "arquivo": "chespirito-lista-ch-431-incompleto.mp4",
+      "motivo": "Esquete Comendo Ovos já está incluída no programa composto de 1989."
+    },
+    {
+      "arquivo": "chespirito-lista-ch-442-incompleto.mp4",
+      "motivo": "Esquete Quem Ensina Sabe já está incluída no programa composto de 1989."
+    },
+    {
+      "arquivo": "chespirito-lista-ch-475-incompleto-corrigido.mp4",
+      "motivo": "A montagem repete O Bolo que Deu Bolo, já incluído em outro programa de 1990."
+    }
+  ]
 }
