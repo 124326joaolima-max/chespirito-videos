@@ -3,7 +3,7 @@
   "nome": "Reorganização do Programa Chespirito",
   "status": "aplicada_ao_catalogo",
   "regras": {
-    "temporada_1": "Somente os oito volumes O Melhor do Chespirito, na ordem dos DVDs.",
+    "temporada_1": "Os oito volumes O Melhor do Chespirito, seguidos por Aventuras em Marte (1981) e A Nova Lenda do Riacho Molhado (1985).",
     "criterio_streaming": "Organizar como catálogo de streaming: cada episódio representa um programa original completo, com suas esquetes reunidas na ordem correta. Não exibir esquetes componentes como episódios independentes.",
     "agrupamento_de_anos": "Temporadas curtas de anos consecutivos foram agrupadas: 1987–1989 e 1992–1995. Não há temporada isolada com apenas um episódio.",
     "idioma": "Considerar somente material com dublagem em português. Programas sem qualquer trecho dublado não entram e não consomem numeração.",
@@ -65,6 +65,24 @@
           "episodio": 8,
           "titulo": "O Melhor do Chespirito — Vol. 8",
           "arquivo": "dvd-melhor-do-chespirito-vol8.mp4",
+          "origem": "fase1"
+        },
+        {
+          "episodio": 9,
+          "titulo": "Aventuras em Marte",
+          "arquivo": "chespirito-telefilme-chapolin-aventuras-em-marte-1981.mp4",
+          "ano": 1981,
+          "subido": true,
+          "tipo": "telefilme",
+          "origem": "fase1"
+        },
+        {
+          "episodio": 10,
+          "titulo": "A Nova Lenda do Riacho Molhado",
+          "arquivo": "melhor-chespirito-chapolin-a-lenda-do-riacho-molhado-1985.mp4",
+          "ano": 1985,
+          "subido": true,
+          "tipo": "esquete",
           "origem": "fase1"
         }
       ]
@@ -189,83 +207,73 @@
       "episodios": [
         {
           "episodio": 1,
-          "titulo": "O Exame de Recuperação / O Tiro Saiu pela Culatra / O Bolo que Deu Bolo",
-          "arquivo": "chespirito-fase2-1990-01-o-exame-de-recuperacao.mp4",
-          "ano": 1990,
-          "estreia": null,
-          "subido": true,
-          "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 131
-        },
-        {
-          "episodio": 2,
-          "titulo": "Oras Bolas, Chimoltrufia",
+          "titulo": "Ora Bolas, Chimoltrúfia!",
           "arquivo": "chespirito-fase2-1990-03-bks-oras-bolas-chimoltrufia.mp4",
           "ano": 1990,
           "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 133
+          "episodio_original_catalogo": null
         },
         {
-          "episodio": 3,
+          "episodio": 2,
           "titulo": "Romeu e Julieta... um Romance de Dar Pena! / O Juiz de Paz... e Cheio de Amor pra Dar! / Uma Mulher Fatal / A Prova de Recuperação",
           "arquivo": "chespirito-lista-ch-469-1990-ep03.mp4",
           "ano": 1990,
-          "estreia": "1990-01-15",
+          "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 155
+          "episodio_original_catalogo": null
+        },
+        {
+          "episodio": 3,
+          "titulo": "Os Mais Lindos Crimes de Fadas... Ou Melhor É... Contos de Fraudes... Não, É?... Bom, Você Entendeu, Não É? / O Mistério da Velha Mina Abandonada, da Época do Século XVII, e que Está a Ponto de Desmoronar / Tá Pensando que É o Telefone da Sogra? / Uma Aula sobre Dom Quixote de la Mancha",
+          "arquivo": "chespirito-lista-ch-471-1990-ep05.mp4",
+          "ano": 1990,
+          "estreia": null,
+          "subido": true,
+          "tipo": "programa parcial ou composto",
+          "episodio_original_catalogo": null
         },
         {
           "episodio": 4,
-          "titulo": "Os Mais Lindos Crimes de Fadas... Contos de Fraudes / O Mistério da Velha Mina Abandonada / Tá Pensando que É o Telefone da Sogra? / Uma Aula sobre Dom Quixote de la Mancha",
-          "arquivo": "chespirito-lista-ch-471-1990-ep05.mp4",
-          "ano": 1990,
-          "estreia": "1990-02-05",
-          "subido": true,
-          "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 156
-        },
-        {
-          "episodio": 5,
           "titulo": "O Pequeno Grande Artista / Devo, Não Nego, Pago quando Puder! / Cirurgiões ou Trapalhões? / Aula de História",
           "arquivo": "chespirito-lista-ch-473-1990-ep07.mp4",
           "ano": 1990,
-          "estreia": "1990-02-19",
+          "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 157
+          "episodio_original_catalogo": null
         },
         {
-          "episodio": 6,
+          "episodio": 5,
           "titulo": "Televisão de Segunda Mão / Os Lunáticos Invadem a Terra / Quem Lê Sabe Mais",
           "arquivo": "chespirito-lista-ch-479-1990-ep13.mp4",
           "ano": 1990,
-          "estreia": "1990-05-07",
+          "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 158
+          "episodio_original_catalogo": null
         },
         {
-          "episodio": 7,
+          "episodio": 6,
           "titulo": "Acudam o Toureiro! / Encomenda Especial / Ajudando a Cruz Vermelha",
           "arquivo": "chespirito-lista-ch-482-incompleto.mp4",
           "ano": 1990,
-          "estreia": "1990-06-25",
+          "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 179
+          "episodio_original_catalogo": null
         },
         {
-          "episodio": 8,
+          "episodio": 7,
           "titulo": "Essa Dupla Não É Sopa! / O Tiro Saiu pela Culatra / Quem Não For ao Baile, Dança! / Que Cachorrada, Cunhado!",
           "arquivo": "chespirito-lista-ch-495-1990-ep29-corrigido.mp4",
           "ano": 1990,
-          "estreia": "1990-12-31",
+          "estreia": null,
           "subido": true,
           "tipo": "programa parcial ou composto",
-          "episodio_original_catalogo": 159
+          "episodio_original_catalogo": null
         }
       ]
     },
