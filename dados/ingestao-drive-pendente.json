@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "origem": {
+    "pasta": "Episódios CH",
+    "drive_folder_id": "1MBAmxT_jcjHVYl0J6lOjRUtqYJZEo1CX",
+    "observacao": "Os nomes abaixo identificam arquivos de edição; não são títulos oficiais de episódios ou esquetes."
+  },
+  "arquivos": [
+    {
+      "arquivo": "Chespirito - Ratos no restaurante.mp4",
+      "classe": "episodio_compilado_candidato",
+      "titulo_catalogo": null,
+      "status": "aguardando_vinculo_com_id_drive_e_conferencia",
+      "observacao": "Nome de trabalho; não converter automaticamente em título oficial."
+    },
+    {
+      "arquivo": "Especial viagem espacial.mp4",
+      "classe": "episodio_compilado_candidato",
+      "titulo_catalogo": "Uma Viagem Espacial",
+      "ano": 1989,
+      "esquetes_definidas": [
+        "Aula sobre as Plantas",
+        "Comendo Ovos",
+        "Os Atropelados",
+        "Uma Viagem Espacial"
+      ],
+      "esquetes_excluidas": [
+        "Quem Ensina, Sabe!"
+      ],
+      "status": "composicao_editorial_recuperada; aguarda_vinculo_com_id_drive_e_teste_de_stream",
+      "observacao": "A ordem acima é a ordem de montagem definida; o título do arquivo é apenas identificador."
+    },
+    {
+      "arquivo": "O calo do Senhor Barriga e outras histórias.mp4",
+      "classe": "episodio_compilado_candidato",
+      "titulo_catalogo": null,
+      "status": "aguardando_vinculo_com_id_drive_e_conferencia",
+      "observacao": "O catálogo atual já contém o programa de 1988 'Ciências Naturais / Confusão de Cartas / O Calo'; conferir se este arquivo é nova montagem ou versão substituta antes de criar registro."
+    },
+    {
+      "arquivo": "Os atropelados e outras histórias.mp4",
+      "classe": "episodio_compilado_candidato",
+      "titulo_catalogo": null,
+      "status": "aguardando_vinculo_com_id_drive_e_conferencia",
+      "observacao": "Não cadastrar como esquete isolada. Conferir a composição completa e evitar duplicar 'Os Atropelados' na compilação 'Uma Viagem Espacial'."
+    },
+    {
+      "arquivo": "Picadinho da dona Clotilde e outras histórias.mp4",
+      "classe": "episodio_compilado_candidato",
+      "titulo_catalogo": "Porca Solta Ataca Novamente / O Picadinho da Dona Clotilde",
+      "ano": 1988,
+      "esquetes_confirmadas_no_material_de_origem": [
+        "Porca Solta Ataca Novamente",
+        "O Picadinho da Dona Clotilde"
+      ],
+      "status": "composicao_parcial_recuperada; aguarda_vinculo_com_id_drive_e_conferencia",
+      "observacao": "O programa mexicano 413 (05/09/1988) contém essas duas esquetes dubladas; Bomba de Ar e Mapas do Tesouro ficam de fora por falta de dublagem localizada. Não presumir que o arquivo atual contenha somente essas duas."
+    },
+    {
+      "arquivo": "Qual é o seu signo_ Se é que isto significa alguma c...",
+      "classe": "episodio_ou_material_de_edicao_nao_confirmado",
+      "titulo_catalogo": null,
+      "status": "aguardando_identificacao",
+      "observacao": "Nome truncado e não oficial; não publicar até recuperar a composição e confirmar se é episódio ou recurso de edição."
+    },
+    {
+      "arquivo": "Transição chaves.mp4",
+      "classe": "material_auxiliar",
+      "titulo_catalogo": null,
+      "status": "nao_publicar_como_episodio",
+      "observacao": "Transição de edição; manter como recurso auxiliar."
+    }
+  ],
+  "regras_de_ingestao": [
+    "Somente programas completos ou compilações editoriais aprovadas entram na sequência de episódios.",
+    "Aberturas e transições são recursos de edição e nunca episódios independentes.",
+    "Não usar nomes de arquivos como títulos oficiais.",
+    "Conferir duplicatas pelo conteúdo, títulos alternativos e registros compostos antes de inserir.",
+    "Preservar cronologia e ordem interna das esquetes.",
+    "Não marcar como reproduzível até validar o link direto do Drive no player Nuvio."
+  ]
+}
