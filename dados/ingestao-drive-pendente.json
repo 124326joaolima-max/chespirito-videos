@@ -9,9 +9,12 @@
     {
       "arquivo": "Chespirito - Ratos no restaurante.mp4",
       "classe": "episodio_compilado_candidato",
-      "titulo_catalogo": null,
-      "status": "aguardando_vinculo_com_id_drive_e_conferencia",
-      "observacao": "Nome de trabalho; não converter automaticamente em título oficial."
+      "titulo_catalogo": "Ratos no Restaurante",
+      "status": "id_drive_identificado; aguarda_validacao_de_stream_e_identificacao_da_composicao",
+      "observacao": "O usuário confirmou que este ID corresponde ao arquivo de trabalho 'Chespirito - Ratos no restaurante.mp4'. O nome ainda não foi confirmado como título oficial do programa nem sua composição foi conferida. Não marcar reproduzível até testar o endpoint no Nuvio.",
+      "drive_file_id": "1kgFp4b1elIfV-XeeD8IuVF2MekGpv003",
+      "drive_view_url": "https://drive.google.com/file/d/1kgFp4b1elIfV-XeeD8IuVF2MekGpv003/view",
+      "drive_direct_candidate": "https://drive.google.com/uc?export=download&id=1kgFp4b1elIfV-XeeD8IuVF2MekGpv003"
     },
     {
       "arquivo": "Especial viagem espacial.mp4",
