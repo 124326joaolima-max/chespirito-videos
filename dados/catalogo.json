@@ -4060,7 +4060,7 @@
       "episodio": 9,
       "arquivo": "dvd-melhor-do-chaves-vol2-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 2",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 2, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 2,
       "duracao_s": 66.2,
       "altura": 480,
@@ -4071,7 +4071,7 @@
       "episodio": 10,
       "arquivo": "dvd-melhor-do-chaves-vol3-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 3",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 3, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 3,
       "duracao_s": 69.7,
       "altura": 480,
@@ -4082,7 +4082,7 @@
       "episodio": 11,
       "arquivo": "dvd-melhor-do-chaves-vol4-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 4",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 4, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 4,
       "duracao_s": 66.2,
       "altura": 480,
@@ -4093,7 +4093,7 @@
       "episodio": 12,
       "arquivo": "dvd-melhor-do-chaves-vol5-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 5",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 5, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 5,
       "duracao_s": 66.2,
       "altura": 480,
@@ -4104,7 +4104,7 @@
       "episodio": 13,
       "arquivo": "dvd-melhor-do-chaves-vol6-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 6",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 6, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 6,
       "duracao_s": 66.2,
       "altura": 480,
@@ -4115,7 +4115,7 @@
       "episodio": 14,
       "arquivo": "dvd-melhor-do-chaves-vol7-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 7",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 7, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 7,
       "duracao_s": 69.7,
       "altura": 480,
@@ -4126,7 +4126,7 @@
       "episodio": 15,
       "arquivo": "dvd-melhor-do-chaves-vol8-menu.mp4",
       "titulo": "Menu — O Melhor do Chaves — Vol. 8",
-      "sinopse": "",
+      "sinopse": "Tela de menu do DVD O Melhor do Chaves — Vol. 8, destinada à navegação e à seleção do conteúdo do disco.",
       "volume": 8,
       "duracao_s": 66.2,
       "altura": 480,
@@ -4379,7 +4379,7 @@
       "arquivo": "especiais-chaves-musica-para-todos-riosound.mp4",
       "titulo": "Música para todos!",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "As crianças formam uma pequena orquestra no pátio da vila. O barulho dos instrumentos incomoda Seu Madruga, que tenta encontrar uma maneira de conseguir silêncio.",
       "subido": true
     },
     {
@@ -4389,7 +4389,7 @@
       "arquivo": "especiais-chaves-seu-madruga-leiteiro-riosound.mp4",
       "titulo": "Seu Madruga leiteiro",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Seu Madruga começa a trabalhar como leiteiro. Ao descobrirem cachorrinhos recém-nascidos com fome, Chaves e Chiquinha pegam algumas garrafas de leite para alimentá-los sem pedir autorização.",
       "subido": true
     },
     {
@@ -4399,7 +4399,7 @@
       "arquivo": "especiais-chaves-sem-escola-por-um-dia-riosound.mp4",
       "titulo": "Sem escola por um dia",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Em “Pedindo esmola”, Peterete faz Chompiras se disfarçar de mendigo para conseguir dinheiro. Em “Sem escola por um dia”, Chaves e Chiquinha faltam à aula e, temendo a reação de Seu Madruga, Chiquinha inventa um plano para justificar a ausência.",
       "subido": true
     },
     {
@@ -4409,7 +4409,7 @@
       "arquivo": "especiais-chaves-pedindo-esmola-riosound.mp4",
       "titulo": "Pedindo esmola",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Peterete convence Chompiras a se vestir de mendigo e pedir esmolas na rua, na tentativa de conseguir dinheiro. A situação se complica quando a dupla tenta levar o disfarce adiante.",
       "subido": true
     },
     {
@@ -4419,7 +4419,7 @@
       "arquivo": "especiais-chaves-barbeiragens-na-barbearia-riosound.mp4",
       "titulo": "Barbeiragens na barbearia",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Seu Madruga passa a trabalhar como cabeleireiro, enquanto Chaves ganha dinheiro engraxando sapatos. Os novos serviços provocam confusão quando Senhor Barriga, Quico e Dona Florinda aparecem no salão.",
       "subido": true
     },
     {
@@ -4429,7 +4429,7 @@
       "arquivo": "especiais-chaves-um-varal-disputado-riosound.mp4",
       "titulo": "Um varal disputado",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Seu Madruga, Dona Florinda e Dona Clotilde disputam o espaço para estender roupas no varal da vila. Chiquinha ainda envolve Chaves em uma de suas travessuras.",
       "subido": true
     },
     {
@@ -4439,7 +4439,7 @@
       "arquivo": "especiais-chaves-estudando-historia-riosound.mp4",
       "titulo": "Estudando História",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Chaves e Chiquinha estudam o tema da Independência para a aula de História, enquanto a preparação para a lição se mistura às confusões da vila.",
       "subido": true
     },
     {
@@ -4449,7 +4449,7 @@
       "arquivo": "especiais-chaves-por-que-as-bolas-quicam-o-duelo-de-repentes-riosound.mp4",
       "titulo": "Por que as bolas quicam / O duelo de repentes",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Em “Por que as bolas quicam”, Chaves pergunta a Seu Madruga por que as bolas pulam. Em “O duelo de repentes”, dois homens disputam, por meio de versos e música, a mão de Tonha.",
       "subido": true
     },
     {
@@ -4459,7 +4459,7 @@
       "arquivo": "especiais-chaves-manual-contra-ladroes-seu-madruga-jardineiro-riosound.mp4",
       "titulo": "Manual contra ladrões / Seu Madruga jardineiro",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Em “Manual contra ladrões”, uma mulher demonstra ao marido como está preparada para reagir caso ladrões invadam a casa. Em “Seu Madruga jardineiro”, ele tenta plantar uma muda de chirimoia, mas as crianças atrapalham o serviço.",
       "subido": true
     }
   ],
@@ -7463,7 +7463,7 @@
       "arquivo": "especiais-chapolin-leonardo-da-vinci-perdida-1984.mp4",
       "titulo": "Leonardo da Vinci",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Um pintor fica desesperado ao descobrir que sua empregada danificou uma de suas obras. Ao tentar ajudar, Chapolin também estraga o retrato do importante general Vivár e conta a história de Leonardo da Vinci, que passou por situação semelhante.",
       "subido": true
     },
     {
@@ -7503,7 +7503,7 @@
       "arquivo": "especiais-chapolin-cuidado-com-o-lobisomem-riosound.mp4",
       "titulo": "Cuidado com o lobisomem!",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Um homem desenvolve um líquido capaz de amolecer objetos, mas sua invenção desperta o interesse de pessoas perigosas. Enquanto isso, uma mulher teme a presença de um lobisomem e pede ajuda ao Chapolin Colorado.",
       "subido": true
     },
     {
@@ -7513,7 +7513,7 @@
       "arquivo": "especiais-chapolin-atendimento-hospitalar-brincadeirinhas-pesadas-riosound.mp4",
       "titulo": "Atendimento hospitalar / Brincadeirinhas pesadas",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Dr. Chapatin tenta atender um homem ferido no hospital. Em seguida, uma mulher chama Chapolin porque teme que as brincadeiras do tio Ramón agravem os problemas cardíacos do marido.",
       "subido": true
     },
     {
@@ -7533,7 +7533,7 @@
       "arquivo": "especiais-chapolin-os-contrabandistas-fazem-a-festa-parte-1-riosound.mp4",
       "titulo": "Os contrabandistas fazem a festa — Parte 1",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Rubén organiza uma festa à fantasia em sua casa. Durante a comemoração, um detetive desconfia que contrabandistas estão entre os convidados e chama Chapolin para investigar.",
       "subido": true
     },
     {
@@ -7543,7 +7543,7 @@
       "arquivo": "especiais-chapolin-os-contrabandistas-fazem-a-festa-parte-2-riosound.mp4",
       "titulo": "Os contrabandistas fazem a festa — Parte 2",
       "tipo": "especial-dublagem-alternativa",
-      "sinopse": "",
+      "sinopse": "Chapolin e o detetive continuam investigando a festa à fantasia para identificar os contrabandistas infiltrados. Como todos estão fantasiados, descobrir quem está por trás do esquema se torna ainda mais complicado.",
       "subido": true
     }
   ],
